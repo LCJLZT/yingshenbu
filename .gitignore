@@ -1,0 +1,17 @@
+# 密钥
+.env
+.env.*
+*.key
+
+# 语料与生成物：不入库（版权 + 体积），只保留人工整理的元数据
+corpus/*
+!corpus/aliases.seed.json
+!corpus/chapter_fix.json
+!corpus/link_fix.json
+!corpus/extras.json
+reports/
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+node_modules/

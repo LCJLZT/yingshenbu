@@ -1,0 +1,51 @@
+[
+  {
+    "title": "幽魂",
+    "category": "头目",
+    "chapter": "火照黑云",
+    "chapterNo": 1,
+    "reason": "游戏内无影神图。BWIKI 该页明写「游戏中并无幽魂的影神图，本页采用了金池长老的影神图」，故不计入案卷，另列。"
+  },
+  {
+    "title": "菇男",
+    "category": "小妖",
+    "chapter": "夜生白露",
+    "chapterNo": 3,
+    "reason": "BWIKI 影神图目录收录，但本项目所用的影神图全文语料未收此条，待补。"
+  },
+  {
+    "title": "蘑女",
+    "category": "头目",
+    "chapter": "曲度紫鸳",
+    "chapterNo": 4,
+    "reason": "BWIKI 影神图目录收录，但本项目所用的影神图全文语料未收此条，待补。"
+  },
+  {
+    "title": "九叶灵芝精",
+    "category": "头目",
+    "chapter": "日落红尘",
+    "chapterNo": 5,
+    "reason": "BWIKI 影神图目录收录，但本项目所用的影神图全文语料未收此条，待补。"
+  },
+  {
+    "title": "狮天兵",
+    "category": "小妖",
+    "chapter": "未竟",
+    "chapterNo": 6,
+    "reason": "BWIKI 影神图目录收录，但本项目所用的影神图全文语料未收此条，待补。"
+  },
+  {
+    "title": "青面獠牙兽",
+    "category": "妖王",
+    "chapter": "夜生白露",
+    "chapterNo": 3,
+    "reason": "BWIKI 页注明「游戏内影神图未收录」，只有目录占位，不计入案卷。"
+  },
+  {
+    "title": "石猿",
+    "category": "妖王",
+    "chapter": "未竟",
+    "chapterNo": 6,
+    "reason": "BWIKI 页注明「游戏内影神图未收录」，只有目录占位，不计入案卷。"
+  }
+]
